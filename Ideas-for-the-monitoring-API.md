@@ -1,6 +1,3 @@
-Ideas for the monitoring API
-============================
-
 Monitoring flows
 ----------------
 
